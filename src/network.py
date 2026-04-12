@@ -18,14 +18,14 @@ def get_params(scale: int = 1000) -> dict:
         "v_reset": -65 * mV,
         "v_thresh": -50 * mV,
         "refractory": 5 * ms,
-        "input_drive_E": 18 * mV,
-        "input_drive_I": 16 * mV,
+        "input_drive_E": 15 * mV,
+        "input_drive_I": 13 * mV,
         "p_ee": 0.02,
         "p_ei": 0.02,
         "p_ie": 0.02,
         "p_ii": 0.02,
-        "w_ee": 0.6 * mV,
-        "w_ei": 0.6 * mV,
+        "w_ee": 0.4 * mV,
+        "w_ei": 0.4 * mV,
         "w_ie": -1.2 * mV,
         "w_ii": -1.0 * mV,
     }
@@ -80,8 +80,8 @@ def build_basic_network(scale: int = 1000, seed_value: int = 42):
     E.tau = params["tau"]
     Inh.tau = params["tau"]
 
-    E.I_input = params["input_drive_E"]
-    Inh.I_input = params["input_drive_I"]
+    E.I_input = params["input_drive_E"] + np.random.randn(params["Ne"]) * 1.5 * mV
+    Inh.I_input = params["input_drive_I"] + np.random.randn(params["Ni"]) * 1.5 * mV
 
     S_EE = Synapses(E, E, on_pre="v_post += w", namespace={"w": params["w_ee"]})
     S_EE.connect(condition="i != j", p=params["p_ee"])
