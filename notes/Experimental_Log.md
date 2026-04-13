@@ -71,5 +71,15 @@ Observed:
 Interpretation:
 Cell-level silencing effectively disrupted the intended target memory while also causing a smaller off-target impairment in the overlapping non-target memory. This off-target effect is consistent with shared neurons between memories A and B.
 
+Synaptic Depotentiation of Overlapping Memories:
+Observed:
+- Targeted depotentiation successfully reduced the mean recurrent AA synaptic weight.
+- Baseline and post-depotentiation recall rasters for memory A looked very similar overall.
+- Memory B recall also remained largely unchanged after depotentiating memory A-related synapses.
+- Completion and recall comparison plots showed only a very small or negligible drop.
+
+Interpretation:
+The depotentiation mechanism is working at the synaptic level because the targeted weights were clearly weakened. However, under the current parameter setting, this weakening is not strong enough to produce a clear behavioral recall deficit. The network is still able to support recall through remaining recurrent connections, overlap structure, or cue-driven activity.
+
 Next step:
-Compare cell-level silencing with synapse-level depotentiation of memory A-related connections.
+Proceed to the next experiment in the pipeline, and revisit depotentiation later for tuning if a stronger recall impairment is needed.

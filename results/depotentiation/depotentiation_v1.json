@@ -1,0 +1,14 @@
+{
+  "baseline_A_recall_fraction": 0.515625,
+  "depot_A_recall_fraction": 0.53125,
+  "baseline_B_recall_fraction": 0.5,
+  "depot_B_recall_fraction": 0.5,
+  "A_recall_drop": -0.015625,
+  "B_recall_drop": 0.0,
+  "AA_mean_before": 0.19135430887833346,
+  "AA_mean_after": 0.0382708617756667,
+  "baseline_A_non_memory_fraction": 0.036684782608695655,
+  "depot_A_non_memory_fraction": 0.036684782608695655,
+  "baseline_B_non_memory_fraction": 0.04076086956521739,
+  "depot_B_non_memory_fraction": 0.02717391304347826
+}

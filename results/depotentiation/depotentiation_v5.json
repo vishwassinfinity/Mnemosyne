@@ -1,0 +1,21 @@
+{
+  "memory_A_size": 64,
+  "memory_B_size": 64,
+  "shared_size": 19,
+  "A_only_size": 45,
+  "B_only_size": 45,
+  "partial_cue_A_size": 11,
+  "partial_cue_B_size": 11,
+  "baseline_A_recall_fraction": 0.171875,
+  "depot_A_recall_fraction": 0.171875,
+  "baseline_B_recall_fraction": 0.171875,
+  "depot_B_recall_fraction": 0.171875,
+  "A_completion_before": 0.029411764705882353,
+  "A_completion_after": 0.029411764705882353,
+  "B_completion_before": 0.058823529411764705,
+  "B_completion_after": 0.058823529411764705,
+  "A_completion_drop": 0.0,
+  "B_completion_drop": 0.0,
+  "AA_mean_before_mV": 0.1605591684140475,
+  "AA_mean_after_mV": 0.02716746033330904
+}
