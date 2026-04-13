@@ -40,5 +40,16 @@ Observed:
 Interpretation:
 The network now shows more selective recall, with memory A reactivation exceeding non-memory activation. However, pattern completion remains modest because the recalled memory A size is only slightly larger than the partial cue itself.
 
+Overlapping memories v1:
+Observed:
+- Defined memory A and memory B with controlled partial overlap.
+- Memory A size: 64, memory B size: 64, shared neurons: 19.
+- Trained memory A and memory B sequentially using cue-focused STDP.
+- Training raster showed distinct A-only, B-only, and shared neuron populations.
+- Mean EE weights after training were not equal across groups: BB was strongest, AA was weaker, and outside weights remained relatively high.
+
+Interpretation:
+The network now contains two overlapping memory populations, but sequential training introduced interference. Memory B appears to have strengthened more than memory A, suggesting that the second memory may partially overwrite or compete with the first.
+
 Next step:
-Train overlapping memories A and B with partial overlap, then compare recall and interference between them.
+Test cue-specific recall for memory A and memory B separately, then measure recall strength and interference between the two memories.
