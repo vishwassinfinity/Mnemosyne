@@ -81,5 +81,17 @@ Observed:
 Interpretation:
 The depotentiation mechanism is working at the synaptic level because the targeted weights were clearly weakened. However, under the current parameter setting, this weakening is not strong enough to produce a clear behavioral recall deficit. The network is still able to support recall through remaining recurrent connections, overlap structure, or cue-driven activity.
 
+Reconsolidation Disruption of Overlapping Memories v2:
+
+Observed:
+-Targeted reconsolidation disruption successfully reduced the mean strength of the selected synapses.
+-The targeted weight comparison plot showed a clear drop after disruption.
+-Baseline and post-disruption recall for memory A looked almost identical overall.
+-Memory B recall also remained essentially unchanged after disrupting memory A-related completion pathways.
+-Recall comparison and drop plots showed little to no measurable behavioral effect.
+
+Interpretation:
+The reconsolidation disruption is working at the synaptic level because the selected pathway weights were clearly weakened. However, under the current parameter setting, this disruption is still not strong enough to impair recall in a visible way. The network is likely compensating through alternate recurrent routes, overlap structure, or direct cue support, allowing both memories to remain stable despite the targeted weakening.
+
 Next step:
-Proceed to the next experiment in the pipeline, and revisit depotentiation later for tuning if a stronger recall impairment is needed.
+Proceed to the next experiment in the pipeline, and revisit reconsolidation disruption later for tuning if a stronger or more selective recall deficit is needed

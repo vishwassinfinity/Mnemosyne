@@ -1,0 +1,14 @@
+{
+  "memory_A_size": 64,
+  "memory_B_size": 64,
+  "shared_size": 19,
+  "baseline_A_recall_fraction": 0.171875,
+  "recon_A_recall_fraction": 0.171875,
+  "baseline_B_recall_fraction": 0.171875,
+  "recon_B_recall_fraction": 0.171875,
+  "A_recall_drop": 0.0,
+  "B_recall_drop": 0.0,
+  "targeted_weight_mean_before": 0.18149923982130914,
+  "targeted_weight_mean_after": 0.0635247339374582,
+  "num_targeted_synapses": 4
+}
