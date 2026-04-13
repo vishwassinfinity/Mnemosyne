@@ -18,20 +18,20 @@ def get_params(scale: int = 1000) -> dict:
         "v_reset": -65 * mV,
         "v_thresh": -50 * mV,
         "refractory": 5 * ms,
-        "input_drive_E": 15 * mV,
-        "input_drive_I": 13 * mV,
-        "p_ee": 0.02,
+        "input_drive_E": 14 * mV,
+        "input_drive_I": 12 * mV,
+        "p_ee": 0.015,
         "p_ei": 0.02,
         "p_ie": 0.02,
         "p_ii": 0.02,
-        "w_ee": 0.4 * mV,
-        "w_ei": 0.4 * mV,
-        "w_ie": -1.2 * mV,
+        "w_ee": 0.32 * mV,
+        "w_ei": 0.35 * mV,
+        "w_ie": -1.25 * mV,
         "w_ii": -1.0 * mV,
     }
 
 
-def build_basic_network(scale: int = 1000, seed_value: int = 42):
+def build_basic_network(scale: int = 1000, seed_value: int = 42, use_plastic_ee: bool = False):
     start_scope()
     seed(seed_value)
     np.random.seed(seed_value)
@@ -80,11 +80,14 @@ def build_basic_network(scale: int = 1000, seed_value: int = 42):
     E.tau = params["tau"]
     Inh.tau = params["tau"]
 
-    E.I_input = params["input_drive_E"] + np.random.randn(params["Ne"]) * 1.5 * mV
-    Inh.I_input = params["input_drive_I"] + np.random.randn(params["Ni"]) * 1.5 * mV
+    E.I_input = params["input_drive_E"] + np.random.randn(params["Ne"]) * 2.0 * mV
+    Inh.I_input = params["input_drive_I"] + np.random.randn(params["Ni"]) * 2.0 * mV
 
-    S_EE = Synapses(E, E, on_pre="v_post += w", namespace={"w": params["w_ee"]})
-    S_EE.connect(condition="i != j", p=params["p_ee"])
+    if not use_plastic_ee:
+        S_EE = Synapses(E, E, on_pre="v_post += w", namespace={"w": params["w_ee"]})
+        S_EE.connect(condition="i != j", p=params["p_ee"])
+    else:
+        S_EE = None
 
     S_EI = Synapses(E, Inh, on_pre="v_post += w", namespace={"w": params["w_ei"]})
     S_EI.connect(p=params["p_ei"])
@@ -104,13 +107,18 @@ def build_basic_network(scale: int = 1000, seed_value: int = 42):
     state_E = StateMonitor(E, "v", record=range(min(10, params["Ne"])))
     state_I = StateMonitor(Inh, "v", record=range(min(5, params["Ni"])))
 
-    net = Network(
-        E, Inh,
-        S_EE, S_EI, S_IE, S_II,
-        spike_E, spike_I,
-        rate_E, rate_I,
-        state_E, state_I
-    )
+    net_objects = [
+    E, Inh,
+    S_EI, S_IE, S_II,
+    spike_E, spike_I,
+    rate_E, rate_I,
+    state_E, state_I
+    ]
+
+    if S_EE is not None:
+        net_objects.insert(2, S_EE)
+
+    net = Network(*net_objects)
 
     return {
         "params": params,
