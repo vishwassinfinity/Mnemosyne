@@ -18,5 +18,16 @@ Observed:
 Interpretation:
 STDP is functioning correctly and the network remains stable under plastic EE synapses.
 
+Single memory training v3 accepted.
+Observed:
+- One excitatory subset was repeatedly stimulated as memory A.
+- STDP was enabled during cue periods and disabled during rest periods.
+- Outside-memory EE weights remained mostly stable.
+- Within-memory EE synapses showed stronger changes than outside-memory synapses.
+- Some within-memory synapses potentiated strongly, while others depressed, causing the mean within-memory weight to decrease overall.
+
+Interpretation:
+Learning is now more selective and cue-focused than in earlier runs, even though net within-memory potentiation is not uniform across all trained synapses.
+
 Next step:
-Begin single memory training by repeatedly stimulating one cue-defined excitatory subset.
+Test partial cue recall by presenting only a subset of memory A neurons after training and measuring reactivation of the trained pattern.
