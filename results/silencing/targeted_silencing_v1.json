@@ -1,0 +1,12 @@
+{
+  "baseline_A_recall_fraction": 0.515625,
+  "silenced_A_recall_fraction": 0.0,
+  "baseline_B_recall_fraction": 0.5,
+  "B_with_A_silenced_recall_fraction": 0.359375,
+  "A_recall_drop": 0.515625,
+  "B_recall_drop": 0.140625,
+  "baseline_A_non_memory_fraction": 0.042119565217391304,
+  "silenced_A_non_memory_fraction": 0.03125,
+  "baseline_B_non_memory_fraction": 0.03260869565217391,
+  "silenced_B_non_memory_fraction": 0.028532608695652172
+}

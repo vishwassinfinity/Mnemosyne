@@ -61,5 +61,15 @@ Observed:
 Interpretation:
 This stage reveals whether overlapping memories remain distinguishable after sequential training and how much interference arises from shared neurons and overlapping connectivity.
 
+Targeted silencing v1:
+Observed:
+- Silenced memory A neurons during recall in the overlapping-memory setting.
+- Memory A baseline recall was about 0.51 and dropped to nearly zero after silencing.
+- Memory B baseline recall was about 0.50 and dropped to about 0.36 when memory A was silenced.
+- The target-memory recall drop was much larger than the non-target-memory recall drop.
+
+Interpretation:
+Cell-level silencing effectively disrupted the intended target memory while also causing a smaller off-target impairment in the overlapping non-target memory. This off-target effect is consistent with shared neurons between memories A and B.
+
 Next step:
-Use the overlapping-memory setup to test targeted silencing of memory A and measure whether memory B is also affected.
+Compare cell-level silencing with synapse-level depotentiation of memory A-related connections.
