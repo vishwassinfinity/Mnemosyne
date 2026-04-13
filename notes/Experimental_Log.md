@@ -51,5 +51,15 @@ Observed:
 Interpretation:
 The network now contains two overlapping memory populations, but sequential training introduced interference. Memory B appears to have strengthened more than memory A, suggesting that the second memory may partially overwrite or compete with the first.
 
+Overlapping memory recall v1:
+Observed:
+- Trained overlapping memories A and B with controlled shared neurons.
+- Tested partial cue recall for memory A and memory B separately after freezing STDP.
+- Measured recall fraction, completion fraction, and non-memory activation for both memories.
+- Compared recall strength and interference between A and B.
+
+Interpretation:
+This stage reveals whether overlapping memories remain distinguishable after sequential training and how much interference arises from shared neurons and overlapping connectivity.
+
 Next step:
-Test cue-specific recall for memory A and memory B separately, then measure recall strength and interference between the two memories.
+Use the overlapping-memory setup to test targeted silencing of memory A and measure whether memory B is also affected.

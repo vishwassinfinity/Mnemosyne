@@ -1,0 +1,13 @@
+{
+  "memory_A_size": 64,
+  "memory_B_size": 64,
+  "shared_size": 19,
+  "recall_A_fraction": 0.515625,
+  "recall_A_completion_fraction": 0.03125,
+  "recall_A_non_memory_fraction": 0.042119565217391304,
+  "recall_B_fraction": 0.5,
+  "recall_B_completion_fraction": 0.0,
+  "recall_B_non_memory_fraction": 0.03260869565217391,
+  "A_recalled_B_members": 10,
+  "B_recalled_A_members": 11
+}
