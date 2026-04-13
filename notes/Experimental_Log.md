@@ -29,5 +29,16 @@ Observed:
 Interpretation:
 Learning is now more selective and cue-focused than in earlier runs, even though net within-memory potentiation is not uniform across all trained synapses.
 
+Partial cue recall v2 accepted.
+Observed:
+- Trained memory A and froze STDP before recall testing.
+- Presented a partial cue containing 32 of 64 memory A neurons.
+- Recalled memory A neurons: 33.
+- Active non-memory neurons: 25.
+- Recall selectivity improved compared with the earlier recall run.
+
+Interpretation:
+The network now shows more selective recall, with memory A reactivation exceeding non-memory activation. However, pattern completion remains modest because the recalled memory A size is only slightly larger than the partial cue itself.
+
 Next step:
-Test partial cue recall by presenting only a subset of memory A neurons after training and measuring reactivation of the trained pattern.
+Train overlapping memories A and B with partial overlap, then compare recall and interference between them.
